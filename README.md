@@ -63,7 +63,7 @@ The **Source-to-Pay / Spend Management** market is estimated at **$15–20B+ ARR
 
 ## Open-Source GitHub Projects 🔓
 
-| Project | ⭐ Stars | Description | License | Best For |
+| Project | ⭐ GitHub_Stars | Description | License | Best For |
 |---------|---------|-------------|---------|----------|
 | **[ERPNext](https://github.com/frappe/erpnext)** | [![Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social)](https://github.com/frappe/erpnext/stargazers) | Open-source ERP (GPL-3.0) with **material requests, RFQs with a supplier portal, and scorecards** in one system. Multi-level workflows and budget controls documented. Frappe Cloud hosting from $5/mo; 14-day trial. | GPL-3.0 | SMBs wanting procurement inside a complete open-source ERP with a path to managed hosting |
 | **[Odoo](https://github.com/odoo/odoo)** | [![Stars](https://img.shields.io/github/stars/odoo/odoo?style=social)](https://github.com/odoo/odoo/stargazers) | Open-source ERP (LGPL-3.0) with purchase orders, approvals, receiving, and supplier invoices. Two-step approval with optional third above amount threshold. Odoo Community free to self-host; hosted plans ~$20/user/mo. | LGPL-3.0 | Organizations wanting modular procurement alongside CRM, inventory, and accounting |
@@ -81,8 +81,8 @@ The **Source-to-Pay / Spend Management** market is estimated at **$15–20B+ ARR
 | **[mcp-supplier (zavora-ai)](https://github.com/zavora-ai/mcp-supplier)** | [![Stars](https://img.shields.io/github/stars/zavora-ai/mcp-supplier?style=social)](https://github.com/zavora-ai/mcp-supplier/stargazers) | Supplier Relationship Management platform modeled as a general SRM/procurement backbone (à la SAP Ariba/Coupa/Jaggaer) with gated PO creation, supplier qualification, scorecards, and risk monitoring. | MIT | AI-agent-driven supplier management with governance controls |
 | **[Tryton](https://github.com/tryton/tryton)** | [![Stars](https://img.shields.io/github/stars/tryton/tryton?style=social)](https://github.com/tryton/tryton/stargazers) | Open-source ERP (GPL-3.0) with procurement modules; listed among OSI-approved procurement options. | GPL-3.0 | Teams wanting a modular, Python-based ERP alternative |
 
-> **Sorting:** Table sorted by **GitHub Stars (descending)** — most popular projects first.  
-> **Badge:** Each star badge links directly to the project's stargazers page. Click to see who starred!
+> **Sorting:** Table sorted by **GitHub_Stars (descending)** — most popular projects first.  
+> **Badge:** Each Stars_Badge links directly to the project's stargazers page. Click to see who starred!
 
 ---
 
@@ -101,7 +101,7 @@ The **Source-to-Pay / Spend Management** market is estimated at **$15–20B+ ARR
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), stars (for OSS), and whether it's SaaS or open-source.
+3. Include: name, link, 1–2 sentence description, pricing, free tier, company size (for SaaS), GitHub_Stars (for OSS), and whether it's SaaS or open-source.
 4. Submit PR with a short explanation.
 
 Star the repo if you find it useful! ⭐
